@@ -129,17 +129,21 @@ npm run build
 
 ## Screenshots
 
-### Desktop
+### 1. Desktop
 
 ![Desktop](screenshots/desktop.png)
 
-### Mobile
+### 2. Mobile
 
 ![Mobile](screenshots/mobile.png)
 
-### Small mobile
+### 3. Mobile (узкий экран)
 
 ![Small mobile](screenshots/small-mobile.png)
+
+### 4. iPad
+
+![iPad](screenshots/ipad.png)
 
 ## Особенности реализации
 
